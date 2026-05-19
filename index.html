@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Matrix </title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <canvas id="matrixCanvas"></canvas>
+
+  <header>
+    <h1 class="logo">MATRIX SYSTEM</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Database</a>
+      <a href="#">Agents</a>
+      <a href="#">Access</a>
+    </nav>
+  </header>
+
+
+  <div class="clock-box">
+    <p id="date"></p>
+    <h2 id="clock"></h2>
+  </div>
+
+  <main>
+
+    <section class="hero">
+      <h2 id="title">Wake Up, Neo...</h2>
+
+      <p id="description">
+        O sistema está observando você.
+        Entre na Matrix e encontre oque voce deseja.
+      </p>
+
+      <button id="matrixButton">
+        ENTER THE MATRIX
+      </button>
+    </section>
+
+    <section class="card-section">
+
+      <div class="card" id="card">
+        <h3>System Status</h3>
+
+        <p id="statusText">
+          Sistema seguro...
+        </p>
+
+        <div class="bar">
+          <div class="progress" id="progress"></div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="input-section">
+
+      <input type="text"
+             id="nameInput"
+             placeholder="Digite seu nome">
+
+      <p id="inputMessage">
+        Aguardando identificação...
+      </p>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
